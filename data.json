@@ -1938,6 +1938,16 @@
       "durationMin": 0,
       "ts": "2026-10-30T14:52:55.772Z",
       "progressAfter": 93
+    },
+    {
+      "id": 146,
+      "project": "thebarapp",
+      "title": "Launch links need fixes",
+      "detail": "The download button opens the demo form. Both demo forms showed a thank-you while offline. Staff need a working download link, and venue owners need a clear sign that their request reached us.",
+      "status": "block",
+      "durationMin": 0,
+      "ts": "2026-11-30T07:19:21.363Z",
+      "progressAfter": 93
     }
   ],
   "weekHighlight": {
