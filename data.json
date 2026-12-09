@@ -2038,6 +2038,16 @@
       "durationMin": 0,
       "ts": "2026-12-09T15:34:26.117Z",
       "progressAfter": 93
+    },
+    {
+      "id": 156,
+      "project": "thebarapp",
+      "title": "Fixed build waits for Apple review",
+      "detail": "Apple accepted the build with receipt photos, Chat fixes and the Orderbird comparison. The venue group is linked. Apple must finish reviewing the earlier build before it will review this one.",
+      "status": "block",
+      "durationMin": 0,
+      "ts": "2026-12-09T21:40:45.489Z",
+      "progressAfter": 93
     }
   ],
   "weekHighlight": {
