@@ -2028,6 +2028,16 @@
       "durationMin": 0,
       "ts": "2026-12-09T15:15:50.870Z",
       "progressAfter": 93
+    },
+    {
+      "id": 155,
+      "project": "thebarapp",
+      "title": "Receipt photos and Chat pass testing",
+      "detail": "Workers can save a receipt photo with their Abrechnung. The manager can open it later. The worker and manager also sent messages, and the manager opened a photo from the worker on the Studio test phones.",
+      "status": "done",
+      "durationMin": 0,
+      "ts": "2026-12-09T15:34:26.117Z",
+      "progressAfter": 93
     }
   ],
   "weekHighlight": {
