@@ -1988,6 +1988,16 @@
       "durationMin": 0,
       "ts": "2026-12-09T12:09:30.691Z",
       "progressAfter": 93
+    },
+    {
+      "id": 151,
+      "project": "thebarapp",
+      "title": "DASWZ stock count is ready",
+      "detail": "I tested the Sarti Spritz till link and fixed two whisky bottle sizes and three case sizes. The opening count and the remaining food and drink choices are ready to review. Automatic stock deductions are off.",
+      "status": "done",
+      "durationMin": 0,
+      "ts": "2026-12-09T12:35:36.318Z",
+      "progressAfter": 93
     }
   ],
   "weekHighlight": {
