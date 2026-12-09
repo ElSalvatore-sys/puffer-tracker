@@ -1978,6 +1978,16 @@
       "durationMin": 0,
       "ts": "2026-12-09T11:55:43.436Z",
       "progressAfter": 93
+    },
+    {
+      "id": 150,
+      "project": "thebarapp",
+      "title": "September recipes checked for DASWZ",
+      "detail": "All 377 approved drink recipes and 552 till links match live. A test with real sales used the approved stock rules. Automatic stock deductions need the opening count and the remaining product links.",
+      "status": "done",
+      "durationMin": 0,
+      "ts": "2026-12-09T12:09:30.691Z",
+      "progressAfter": 93
     }
   ],
   "weekHighlight": {
