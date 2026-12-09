@@ -1998,6 +1998,16 @@
       "durationMin": 0,
       "ts": "2026-12-09T12:35:36.318Z",
       "progressAfter": 93
+    },
+    {
+      "id": 152,
+      "project": "thebarapp",
+      "title": "Abrechnung alerts ready in TestFlight",
+      "detail": "A worker submission reached the owner in under one second in the test venue. Studio tests opened the exact Abrechnung with the app running and closed. Classic build 2026120908 is available in both internal test groups.",
+      "status": "done",
+      "durationMin": 0,
+      "ts": "2026-12-09T13:41:19.127Z",
+      "progressAfter": 93
     }
   ],
   "weekHighlight": {
