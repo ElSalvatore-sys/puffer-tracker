@@ -1958,6 +1958,16 @@
       "durationMin": 0,
       "ts": "2026-12-09T10:00:57.568Z",
       "progressAfter": 93
+    },
+    {
+      "id": 148,
+      "project": "thebarapp",
+      "title": "Classic fixes ready in TestFlight",
+      "detail": "Build 2.6 (2026120906) is ready for Test and Daswohzimmer. Manager and worker checks passed on the Studio simulators.",
+      "status": "done",
+      "durationMin": 0,
+      "ts": "2026-12-09T11:16:19.287Z",
+      "progressAfter": 93
     }
   ],
   "weekHighlight": {
