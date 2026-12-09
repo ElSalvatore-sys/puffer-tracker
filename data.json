@@ -1968,6 +1968,16 @@
       "durationMin": 0,
       "ts": "2026-12-09T11:16:19.287Z",
       "progressAfter": 93
+    },
+    {
+      "id": 149,
+      "project": "thebarapp",
+      "title": "Orderbird backup passed a live test",
+      "detail": "The MacBook fetched real sales while the Studio job was paused. Both venue records received the same reports. DASWZ also pulls reservations and staff hours.",
+      "status": "done",
+      "durationMin": 0,
+      "ts": "2026-12-09T11:55:43.436Z",
+      "progressAfter": 93
     }
   ],
   "weekHighlight": {
