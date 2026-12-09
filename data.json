@@ -1948,6 +1948,16 @@
       "durationMin": 0,
       "ts": "2026-11-30T07:19:21.363Z",
       "progressAfter": 93
+    },
+    {
+      "id": 147,
+      "project": "thebarapp",
+      "title": "Beta fixes await release approval",
+      "detail": "The fixes for receipts, shifts, chat and stock passed targeted app tests. The next TestFlight upload waits for release approval.",
+      "status": "block",
+      "durationMin": 0,
+      "ts": "2026-12-09T10:00:57.568Z",
+      "progressAfter": 93
     }
   ],
   "weekHighlight": {
