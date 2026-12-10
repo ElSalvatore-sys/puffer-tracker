@@ -2058,6 +2058,16 @@
       "durationMin": 0,
       "ts": "2026-12-10T01:46:37.636Z",
       "progressAfter": 93
+    },
+    {
+      "id": 158,
+      "project": "thebarapp",
+      "title": "Onboarding and sales checks passed",
+      "detail": "A test worker signed in on a fresh test phone. The receipt photo fit the screen. The Orderbird demo showed real venue sales, and all three staff profiles appeared in the live venue picker.",
+      "status": "done",
+      "durationMin": 0,
+      "ts": "2026-12-10T02:32:33.779Z",
+      "progressAfter": 93
     }
   ],
   "weekHighlight": {
