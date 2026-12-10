@@ -2078,6 +2078,16 @@
       "durationMin": 0,
       "ts": "2026-12-10T02:59:12.339Z",
       "progressAfter": 93
+    },
+    {
+      "id": 160,
+      "project": "thebarapp",
+      "title": "Archive and sales kept together",
+      "detail": "Managers can open the archive in Abrechnung and see receipts and Orderbird totals inside the saved day. The updated Classic build is available in TestFlight.",
+      "status": "done",
+      "durationMin": 0,
+      "ts": "2026-12-10T13:56:09.164Z",
+      "progressAfter": 93
     }
   ],
   "weekHighlight": {
