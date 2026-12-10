@@ -2068,6 +2068,16 @@
       "durationMin": 0,
       "ts": "2026-12-10T02:32:33.779Z",
       "progressAfter": 93
+    },
+    {
+      "id": 159,
+      "project": "thebarapp",
+      "title": "Classic fixes ready in TestFlight",
+      "detail": "Apple released the audited update to the existing test group. The receipt fits the screen, the PIN and onboarding screens work on the test phone, and the demo shows real Orderbird sales.",
+      "status": "done",
+      "durationMin": 0,
+      "ts": "2026-12-10T02:59:12.339Z",
+      "progressAfter": 93
     }
   ],
   "weekHighlight": {
