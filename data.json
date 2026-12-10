@@ -2048,6 +2048,16 @@
       "durationMin": 0,
       "ts": "2026-12-09T21:40:45.489Z",
       "progressAfter": 93
+    },
+    {
+      "id": 157,
+      "project": "thebarapp",
+      "title": "Updated Classic build ready in TestFlight",
+      "detail": "Apple released the build with receipt photos, the newer Chat screens and the Orderbird comparison to the existing test group.",
+      "status": "done",
+      "durationMin": 0,
+      "ts": "2026-12-10T01:46:37.636Z",
+      "progressAfter": 93
     }
   ],
   "weekHighlight": {
