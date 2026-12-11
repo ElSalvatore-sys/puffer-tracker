@@ -2098,6 +2098,16 @@
       "durationMin": 0,
       "ts": "2026-12-11T02:41:16.982Z",
       "progressAfter": 93
+    },
+    {
+      "id": 162,
+      "project": "thebarapp",
+      "title": "Web checklist and inbox fixes live",
+      "detail": "Managers can save and archive checklists, record leave for the selected worker, and see messages in the web inbox.",
+      "status": "done",
+      "durationMin": 0,
+      "ts": "2026-12-11T03:36:47.902Z",
+      "progressAfter": 93
     }
   ],
   "weekHighlight": {
