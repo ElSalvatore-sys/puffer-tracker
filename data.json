@@ -2118,6 +2118,16 @@
       "durationMin": 0,
       "ts": "2026-12-11T05:29:43.117Z",
       "progressAfter": 93
+    },
+    {
+      "id": 164,
+      "project": "thebarapp",
+      "title": "Safer checklist and stock saves",
+      "detail": "The server now protects checklist tasks during edits. The web test saved a stock change only once after a lost reply. We also checked that leave requests stay with the selected worker.",
+      "status": "done",
+      "durationMin": 0,
+      "ts": "2026-12-11T13:01:35.868Z",
+      "progressAfter": 93
     }
   ],
   "weekHighlight": {
