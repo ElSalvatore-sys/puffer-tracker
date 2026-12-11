@@ -2088,6 +2088,16 @@
       "durationMin": 0,
       "ts": "2026-12-10T13:56:09.164Z",
       "progressAfter": 93
+    },
+    {
+      "id": 161,
+      "project": "thebarapp",
+      "title": "To-dos and shift alerts ready",
+      "detail": "Managers can create and assign To-dos. Shift confirmations now alert managers and owners. The simpler archive and Chat order are live in TestFlight build 2026121102.",
+      "status": "done",
+      "durationMin": 0,
+      "ts": "2026-12-11T02:41:16.982Z",
+      "progressAfter": 93
     }
   ],
   "weekHighlight": {
