@@ -2108,6 +2108,16 @@
       "durationMin": 0,
       "ts": "2026-12-11T03:36:47.902Z",
       "progressAfter": 93
+    },
+    {
+      "id": 163,
+      "project": "thebarapp",
+      "title": "Voice notes and shared tasks ready",
+      "detail": "TestFlight build 2026121103 is live. Studio tests showed that a worker can send a voice note, the manager can play it, and shared tasks show who completed them.",
+      "status": "done",
+      "durationMin": 0,
+      "ts": "2026-12-11T05:29:43.117Z",
+      "progressAfter": 93
     }
   ],
   "weekHighlight": {
